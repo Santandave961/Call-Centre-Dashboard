@@ -1,5 +1,5 @@
 # Call-Centre-Dashboard
-A comprehennsive Power BI dashboard for analyzing call centre performance, customer sentiment and operational effiiency across multiple channels and locations.
+A comprehensive Power BI dashboard for analyzing call centre performance, customer sentiment and operational effiiency across multiple channels and locations.
 
 ## Project Overview
 This interactive Power BI Dashboard provides real time insights into call center operations, helping stakeholders make data driven decisions to improve customer service and operational efficiency.
